@@ -18,6 +18,40 @@
 
 ---
 
+## 📸 예시 화면
+
+<p align="center">
+  <img src="docs/screenshots/booth-report.png" alt="AI 수업 코칭 리포트: 루브릭 13개 항목별 점수 막대, 펼친 항목의 1~5점 수준과 근거 발언, 수업 점수 62/100" width="960">
+</p>
+<p align="center"><sub><b>AI 수업 코칭 리포트</b>: 루브릭 항목을 누르면 1~5점 수준(받은 점수 강조), 판단 이유와 근거 발언, 다음 행동이 펼쳐집니다</sub></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/home.png" alt="홈: 다음 수업과 지도안 읽기·녹화·피드백 단계, 12차시 진행"></td>
+    <td width="50%"><img src="docs/screenshots/lesson.png" alt="수업 지도안: 차시 목록, 학습 목표·수업 형태·준비 자료·수업 흐름"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>홈</b>: 다음 수업과 지도안 → 녹화 → 피드백 진행 단계</sub></td>
+    <td align="center"><sub><b>수업 지도안</b>: 12차시 지도안·운영 제안서·루브릭·AI 피드백 기준</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/practice.png" alt="모의수업 녹화: 카메라 미리보기와 지도안 단계별 타임라인"></td>
+    <td width="50%"><img src="docs/screenshots/feedback.png" alt="AI 피드백: 100점 환산 총점, 검토 체크리스트 통과, 루브릭 항목별 점수와 잘한 점"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>모의수업 녹화</b>: 브라우저에서 바로 녹화, 지도안 단계를 옆에 띄움</sub></td>
+    <td align="center"><sub><b>AI 피드백</b>: 총점·체크리스트 8/8 통과·항목별 점수(근거 없으면 판단 불가)</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/booth-analyzing.png" alt="부스 운영: 녹음 파형과 분석 단계, 실시간 음성 기록과 AI 장면 관찰"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub><b>부스 운영</b>: 녹음을 4배속으로 훑으며 발화·게임 기록·AI 장면 관찰이 실시간으로 쌓이고, 음성 분석 → 루브릭 채점 → 근거 대조 → 자체 검토 → 리포트 단계를 보여 줍니다</sub></td>
+  </tr>
+</table>
+
+<sub>※ 로컬 실행 화면입니다. AI 피드백 화면은 앱에 들어 있는 예시 세션(가짜 데이터)입니다.</sub>
+
 ## ✨ 한눈에 보기
 
 ```mermaid
